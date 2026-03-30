@@ -1,0 +1,57 @@
+*{
+   margin: 0;     
+   padding: 0;
+   box-sizing: border-box;
+}
+body{
+    font-family: "Montserrat", sans-serif;
+    font-size: 1.2rem;
+    /* min-height: 100vh; */
+    color: #ffffff;
+}
+
+
+#container{
+    display: flex;
+    justify-content: center;
+    padding-top: 11.7%;
+    height: 100vh;
+    width: 100%;
+
+    background-image: linear-gradient(to bottom, hsl(141deg, 75%, 15%), hsl(141deg, 75%, 5%));
+}
+
+
+.informacoes-faixa{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 27px;
+}
+
+#anterior, #proximo{
+    width: 2.1em;
+} 
+
+#play-pause{
+    width: 3.1em;
+}
+
+.pause{
+    display: none;
+}
+
+#container-botoes{
+    display: flex;
+    flex-flow: row wrap;
+    gap: 9px;
+    margin-top: 15px;
+}
+
+#tempo{
+    background-color: rgb(218, 223, 226);
+    color: black;
+    padding: 15px 12px 10px;
+    border-radius: 50px;
+    margin-top: 5px;
+}
